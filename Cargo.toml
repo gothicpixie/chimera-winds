@@ -1,0 +1,33 @@
+[workspace]
+resolver = "3"
+exclude = ["vendor/chimera"]
+members = ["crates/chimera-winds", "crates/chimera-winds-plugin"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/gothicpixie/chimera-winds"
+
+[workspace.dependencies]
+# Engine source and original notice in vendor/chimera.
+chimera = { path = "vendor/chimera" }
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "fat"
+panic = "abort"
+debug = false
+
+# Plugins run inside someone else's process: a panic must unwind, so nih-plug can catch it at the
+# host boundary instead of the DAW aborting. Build them with `--profile plugin`.
+[profile.plugin]
+inherits = "release"
+panic = "unwind"
+
+[profile.dev]
+opt-level = 1
+
+[profile.test]
+opt-level = 3

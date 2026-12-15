@@ -1,0 +1,10 @@
+# Source distributions contain the instruments and build inputs.
+/research/* export-ignore
+/research/harp -export-ignore
+/research/harp/* export-ignore
+/research/harp/distill.py -export-ignore
+/docs/research_notes export-ignore
+/docs/reports export-ignore
+/docs/investigation-didgeridoo-timbre.md export-ignore
+/vendor/** linguist-vendored
+/crates/chimera-winds-plugin/src/production/calibration.rs linguist-generated

@@ -1,0 +1,39 @@
+Chimera Winds Harmonica 1.0.0
+Apple silicon Mac • AUv2, VST3 and CLAP
+
+Install the format your music app uses. In Finder press Shift-Command-G,
+enter the corresponding folder below, then copy the entire plugin there.
+Create the last folder if needed. Restart your app and rescan instruments.
+
+  .component    ~/Library/Audio/Plug-Ins/Components/
+  .vst3         ~/Library/Audio/Plug-Ins/VST3/
+  .clap         ~/Library/Audio/Plug-Ins/CLAP/
+
+Open Chimera Winds Harmonica 1 by gothicpixie on an instrument track.
+Use your host's parameter panel. The plugin runs offline on the CPU.
+It needs no samples, model downloads or separate runtime installation.
+Leave earlier Lab plugins installed for projects that use them.
+
+Try a bend
+Hold B4 (MIDI 71). Pull the wheel down fully for A4, then release it.
+Play C5 to switch from drawing breath to blowing. For deeper bends, turn
+on Bend Posture, set Bend Range to 3 and try B4 again. The reed pair
+limits how far a pitch can move. Bend Feel shapes low draw attacks.
+
+Try a chord
+Hold C4, E4 and G4, then let go of E4 to cover the middle hole. Reeds
+share one breath. The last key leads and only compatible notes join it.
+With Connected on, gaps up to 32 ms allow slides. Leave more space for
+a fresh attack. Spread opens neighboring holes on a single key.
+
+Shape a phrase
+The mod wheel cups the hands. CC 2 controls breath, CC 11 expression,
+CC 74 tongue position and CC 64 sustain. Channel pressure adds force.
+Phrasing, Phrase Flow and Run Shape control automatic breath, transitions
+and hand movement. Amp blends in saturation, speaker tone and breath
+texture. Set it to zero for the dry physical instrument.
+
+Start in C. For D, turn D Harp on before playing, or let the old sound
+fade for just over one second first. The same fingerings sound two
+semitones higher. The output is mono or identical left and right channels.
+Use a native Apple silicon host. To uninstall, remove the copied bundles.

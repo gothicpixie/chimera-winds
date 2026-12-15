@@ -1,0 +1,25 @@
+# D5 solo, then D4 and D5 through a blocked middle, then open into D G B D and close again.
+0.10  0.88  -4  0 0  0.82 0 holes=4
+1.21  0.88  -4  0 0  0.82 0 holes=1-4 block=2-3
+2.36  0.60  -4  0 0  0.79 0 holes=1-4 block=2-3 seal=1~0
+2.96  0.68  -4  0 0  0.81 0 holes=1-4 block=2-3 seal=0~1 join
+# Open C chord and tongue slap into C octave, then close the bottom.
+4.18  0.12  +4  0 0  0.78 0 holes=1-4 block=2-3 seal=0~1
+4.30  0.57  +4  0 0  0.79 0 holes=1-4 block=2-3 join
+4.87  0.52  +4  0 0  0.77 0 holes=1-4 block=1-3 join
+# Hold G and move lips and tongue.
+5.95  1.07  -2  0.03 0.09  0.84 0 holes=2 open=0.28~0.8 round=1~0.06 tongue=0.07~0.88 curl=.08~.65 hollow=.36~0
+7.02  0.80  -2  0.09 0.03  0.84 0 holes=2 open=0.80~0.28 round=0.06~1 tongue=0.88~0.07 curl=.65~.08 hollow=0~.36 join
+# Lift through the blue notes and resolve to the D octave.
+8.24  0.30  -2 0.4 0.06 0.7 0.06
+8.57  0.44  -3 1.9 0.86 0.80 0.01 tongue=0.15~0.68
+9.03  0.43  -4 0.97 0.05 0.92 0.08 round=0.93~0.52
+9.46  0.71  -4 0.06 0.02 0.85 0 holes=1-4 block=2-3 join
+10.22 0.13  +4 0 0 0.58 0 holes=3-4
+10.44 0.47  -3 0.83 2.01 0.81 0.006
+10.95 1.18  -2 0.06 0.03 0.79 0 holes=2-4 block=3-4 seal=0.84~1 round=0.14~0.83 tongue=0.83~0.18
+# The same five draw holes, narrow to broad tongue contact and back.
+12.84 0.78 -5 0 0 .89 0 holes=1-5 block=2-4 width=0 tongue=.5
+13.62 0.76 -5 0 0 .89 0 holes=1-5 block=2-4 width=0~1 tongue=.5 join
+14.38 0.79 -5 0 0 .89 0 holes=1-5 block=2-4 width=1 tongue=.5 join
+15.17 0.78 -5 0 0 .89 0 holes=1-5 block=2-4 width=1~0 tongue=.5 join

@@ -1,0 +1,41 @@
+[package]
+name = "chimera-winds-plugin"
+description = "The didgeridoo as a CLAP, VST3 and AU instrument: MIDI notes cut the bore, the breath and the tongue play it"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+chimera = { workspace = true }
+chimera-winds = { path = "../chimera-winds" }
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug.git", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683", default-features = false }
+clap-wrapper = "=0.3.1"
+
+[dev-dependencies]
+# the CLAP types nih-plug is built on (the same revision), for tests/clap_host.rs to be a host
+clap-sys = { git = "https://github.com/micahrj/clap-sys.git", rev = "25d7f53fdb6363ad63fbd80049cb7a42a97ac156" }
+
+[features]
+# Build a separate bundle with its own plugin identity and parameters.
+harmonica = []
+harmonica-v1 = ["harmonica"]
+
+[[example]]
+name = "listen"
+required-features = ["harmonica"]
+
+[[example]]
+name = "connected"
+required-features = ["harmonica"]
+
+[[example]]
+name = "blues"
+required-features = ["harmonica"]
+
+[[example]]
+name = "limits"
+required-features = ["harmonica"]

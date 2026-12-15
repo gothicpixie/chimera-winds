@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key>
+  <string>ChimeraWinds</string>
+  <key>CFBundleIdentifier</key>
+  <string>com.github.gothicpixie.chimera-winds.component</string>
+  <key>CFBundleName</key>
+  <string>ChimeraWinds</string>
+  <key>CFBundleDisplayName</key>
+  <string>Chimera Winds</string>
+  <key>CFBundlePackageType</key>
+  <string>BNDL</string>
+  <key>CFBundleSignature</key>
+  <string>????</string>
+  <key>CFBundleShortVersionString</key>
+  <string>@VERSION@</string>
+  <key>CFBundleVersion</key>
+  <string>@VERSION@</string>
+  <key>CFBundleSupportedPlatforms</key>
+  <array>
+    <string>MacOSX</string>
+  </array>
+  <key>LSMinimumSystemVersion</key>
+  <string>11.0</string>
+  <key>NSHumanReadableCopyright</key>
+  <string>MIT licence. Source: https://github.com/gothicpixie/chimera-winds</string>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>AudioComponents</key>
+  <array>
+    <dict>
+      <key>name</key>
+      <string>gothicpixie: Chimera Winds Didgeridoo</string>
+      <key>description</key>
+      <string>A didgeridoo played by a simulated human airway</string>
+      <key>factoryFunction</key>
+      <string>GetPluginFactoryAUV2</string>
+      <key>type</key>
+      <string>aumu</string>
+      <key>subtype</key>
+      <string>Didg</string>
+      <key>manufacturer</key>
+      <string>Gpix</string>
+      <key>version</key>
+      <integer>@AU_VERSION@</integer>
+      <key>sandboxSafe</key>
+      <true/>
+    </dict>
+  </array>
+</dict>
+</plist>

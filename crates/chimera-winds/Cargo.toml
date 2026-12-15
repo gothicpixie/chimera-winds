@@ -1,0 +1,14 @@
+[package]
+name = "chimera-winds"
+description = "Wind instruments a CHIMERA head plays: its whole airway blowing into an instrument at the lips"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[features]
+# Requires the experimental engine patch in the research workspace.
+tongue3 = []
+
+[dependencies]
+chimera = { workspace = true }

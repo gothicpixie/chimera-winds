@@ -1,0 +1,3 @@
+# Use system Git for the public plugin dependencies.
+[net]
+git-fetch-with-cli = true
