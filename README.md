@@ -1,14 +1,24 @@
 # Chimera Winds
 
-**Play a harmonica or didgeridoo from a MIDI keyboard or the piano roll in your music software.** Chimera Winds is a pair of virtual instruments for Apple silicon Macs and a Rust library for making sound in your own programs.
+Jameson Hodge built [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth) to synthesize a human voice. We gave the singer a harmonica.
+
+[Hear the first four bars](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/harmonica.mp3) · [Download Harmonica 1 for Apple silicon](https://github.com/gothicpixie/chimera-winds/releases/tag/harmonica-v1.0.0) · [Install and play](docs/playing.md)
 
 ![A wireframe CHIMERA head cups a harmonica in both hands.](docs/art/chimera-winds.jpg)
 
-Chimera Winds uses physical modeling to simulate both the player and the instrument. [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth) models the air moving from the lungs past the tongue and lips. The same airflow drives the instrument in real time. On harmonica, the player can draw air in or blow it out. On didgeridoo, the lips buzz against a column of air inside the tube.
+Chimera Winds lets you play a ten-hole harmonica or a didgeridoo from a MIDI keyboard or piano roll. You play the notes. CHIMERA supplies the lungs.
 
-A harmonica chord works only if the player can reach the holes and sound the reeds on the same breath. On didgeridoo, hold a single key and the player's tongue and breath put a rhythm into the drone.
+## What happens at the lips?
 
-## Hear it first
+Say "oo" and slowly change it to "ee". Feel how far your tongue moves. CHIMERA models how that movement changes the shape of your airway and which frequencies ring out. Its model follows the air from the lungs, past the vibrating vocal folds and through the mouth to the lips.
+
+We [extended CHIMERA at the lips](vendor/chimera/README.md) so the air pressure in the instrument can push back against the player's breath. The mouth and the instrument are part of the same acoustic simulation.
+
+On the harmonica, ten pairs of reeds share one breath. [Listen at three seconds](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/harmonica.mp3). The player covers the middle hole of a C major chord with the tongue. E drops out while C and G keep ringing. Now try C4 and D4 together. You'll only hear one. They share the first hole, and playing both would mean breathing in and out at the same time.
+
+[Listen to the didgeridoo](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/singing-drone.mp3). In the first five seconds the player mouths "oo, ee, oo" twice. The drone stays on D. At 19 seconds the player starts singing into the tube. You can see the [line of Rust that turns on the vocal folds](crates/chimera-winds/examples/demo.rs#L49).
+
+## Play along
 
 These four-bar examples use the default plugin settings at 120 BPM. Listen to the MP3 or download the MIDI file to try the same part in your own session.
 
@@ -21,8 +31,8 @@ These four-bar examples use the default plugin settings at 120 BPM. Listen to th
 
 The plugins run inside a music app that hosts AUv2, VST3 or CLAP instruments. They take MIDI in and produce audio. You can draw every note and controller change with a mouse. You don't need a microphone, a breath controller or a separate CHIMERA installation. Both instruments run offline on the CPU. Harmonica 1 needs no sample pack or neural network during playback.
 
-- **Have a disk image?** Open it and [install the format your host supports](docs/playing.md#install-a-plugin). The Harmonica 1 disk image contains just the harmonica.
-- **Starting from GitHub?** Check [Releases](https://github.com/gothicpixie/chimera-winds/releases) for a signed Harmonica 1 disk image. If none is listed, [build from source](#build-from-source). The didgeridoo is available as a source build.
+- **Harmonica 1** for Apple silicon Macs comes in a [signed disk image](https://github.com/gothicpixie/chimera-winds/releases/download/harmonica-v1.0.0/Chimera-Winds-Harmonica-1.0.0-arm64.dmg). Open it and [install the format your host supports](docs/playing.md#install-a-plugin).
+- **Didgeridoo** is available as a [source build](#build-from-source).
 - **Writing software?** The [Rust library](crates/chimera-winds/src/lib.rs) lets you render audio without a plugin host. Start with the [harmonica example](crates/chimera-winds/examples/harmonica.rs) or [didgeridoo demo](crates/chimera-winds/examples/demo.rs).
 
 ## Play your first phrase

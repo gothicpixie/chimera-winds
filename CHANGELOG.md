@@ -2,7 +2,11 @@
 
 ## Harmonica 1.0.0
 
-Chimera Winds Harmonica 1 is a ten-hole harmonica you play on an instrument track in your music software. Use a MIDI keyboard or draw notes in the piano roll. The plugin models the air moving through the player and the reeds, so a single breath can carry a slide or sound several holes together.
+What happens if you put a harmonica in the mouth of a voice synthesizer?
+
+Jameson Hodge's [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth) simulates the airway of a singer, from the lungs to the lips. We connected a ten-hole harmonica at the lips so the player and all twenty reeds share one breath. Play it from a MIDI keyboard or draw the notes in your piano roll.
+
+In the clip below, listen for the chord two seconds in. A second later the player's tongue covers just the middle hole. The E disappears while C and G keep ringing. You can play that move by lifting one finger.
 
 [Hear a four-bar example](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/harmonica.mp3) · [Follow the notes and controls](https://github.com/gothicpixie/chimera-winds/blob/main/docs/playing.md#four-bars-of-harmonica)
 
