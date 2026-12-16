@@ -14,13 +14,13 @@ Say "oo" and slowly change it to "ee". Feel how far your tongue moves. CHIMERA m
 
 We [extended CHIMERA at the lips](vendor/chimera/README.md) so the air pressure in the instrument can push back against the player's breath. The mouth and the instrument are part of the same acoustic simulation.
 
-The diagrams below slow down two moments from the recordings. The bars show levels measured from the audio.
+[Watch both examples at full speed with sound](https://github.com/gothicpixie/chimera-winds/blob/main/docs/examples/airway.mp4) or follow the slow motion below. The bars show levels measured from the recordings.
 
-On the harmonica, ten pairs of reeds share one breath. [Listen at three seconds](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/harmonica.mp3). The player covers the middle hole of a C major chord with the tongue. E drops out while C and G keep ringing. Now try C4 and D4 together. You'll only hear one. They share the first hole, and playing both would mean breathing in and out at the same time.
+The cutaway shows the first three holes of the harmonica from above. [Listen at three seconds](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/harmonica.mp3). The player covers the middle hole of a C major chord with the tongue. E drops out while C and G keep ringing. Now try C4 and D4 together. You'll only hear one. They share the first hole, and playing both would mean breathing in and out at the same time.
 
 ![The tongue blocks the middle hole. The level of E drops while C and G continue.](docs/art/tongue-block.gif)
 
-[Listen to the didgeridoo](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/singing-drone.mp3). In the first five seconds the player mouths "oo, ee, oo" twice. The drone stays on D. At 19 seconds the player starts singing into the tube. You can see the [line of Rust that turns on the vocal folds](crates/chimera-winds/examples/demo.rs#L49).
+[Listen to the didgeridoo](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/singing-drone.mp3). The side view traces the tongue and palate directly from CHIMERA’s simulation. In the first five seconds the player mouths "oo, ee, oo" twice. The drone stays on D. At 19 seconds the player starts singing into the tube. You can see the [line of Rust that turns on the vocal folds](crates/chimera-winds/examples/demo.rs#L49).
 
 ![As the mouth moves from oo to ee and back, the harmonics change over a steady D2.](docs/art/vowel-sweep.gif)
 
