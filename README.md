@@ -8,19 +8,25 @@ Jameson Hodge built [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth) 
 
 Chimera Winds lets you play a ten-hole harmonica or a didgeridoo from a MIDI keyboard or piano roll. You play the notes. CHIMERA supplies the lungs.
 
+## What makes Chimera Winds different?
+
+Both instruments start with the same open-source singing voice. We [extended CHIMERA at the lips](vendor/chimera/README.md) so the instrument and the singer share one airway. The player's breath sets the reeds in motion, and pressure from the instrument pushes back into the mouth.
+
+You can hear what that means on a keyboard. Hold C4, E4 and G4 on the harmonica, then lift your middle finger. The player blocks one hole with the tongue and keeps blowing through the other two. Switch to didgeridoo and the same tongue can shape a vowel while the lips keep buzzing.
+
+You can follow both instruments back to the same function in the Rust code. The [harmonica](crates/chimera-winds/src/harmonica.rs#L541-L543) connects ten pairs of reeds to the singer. The [didgeridoo](crates/chimera-winds/src/didgeridoo.rs#L535-L537) connects a tube. The singer even keeps the vocal folds. The [didgeridoo score](crates/chimera-winds/examples/demo.rs#L49) switches them on at 19 seconds.
+
 ## What happens at the lips?
 
-Say "oo" and slowly change it to "ee". Feel how far your tongue moves. CHIMERA models how that movement changes the shape of your airway and which frequencies ring out. Its model follows the air from the lungs, past the vibrating vocal folds and through the mouth to the lips.
-
-We [extended CHIMERA at the lips](vendor/chimera/README.md) so the air pressure in the instrument can push back against the player's breath. The mouth and the instrument are part of the same acoustic simulation.
+Say "oo" and slowly change it to "ee". Feel how far your tongue moves. CHIMERA models how that movement changes the shape of your airway and which frequencies ring out.
 
 [Watch both examples at full speed with sound](https://github.com/gothicpixie/chimera-winds/blob/main/docs/examples/airway.mp4) or follow the slow motion below. The bars show levels measured from the recordings.
 
-The cutaway shows the first three holes of the harmonica from above. [Listen at three seconds](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/harmonica.mp3). The player covers the middle hole of a C major chord with the tongue. E drops out while C and G keep ringing. Now try C4 and D4 together. You'll only hear one. They share the first hole, and playing both would mean breathing in and out at the same time.
+The cutaway shows the first three holes of the harmonica from above. [Listen at three seconds](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/harmonica.mp3). E drops out while C and G keep ringing. Now try C4 and D4 together. You'll only hear one. They share the first hole, and playing both would mean breathing in and out at the same time.
 
 ![The tongue blocks the middle hole. The level of E drops while C and G continue.](docs/art/tongue-block.gif)
 
-[Listen to the didgeridoo](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/singing-drone.mp3). The side view traces the tongue and palate directly from CHIMERA’s simulation. In the first five seconds the player mouths "oo, ee, oo" twice. The drone stays on D. At 19 seconds the player starts singing into the tube. You can see the [line of Rust that turns on the vocal folds](crates/chimera-winds/examples/demo.rs#L49).
+[Listen to the didgeridoo](https://raw.githubusercontent.com/gothicpixie/chimera-winds/main/docs/examples/singing-drone.mp3). The side view traces the tongue and palate directly from CHIMERA’s simulation. In the first five seconds the player mouths "oo, ee, oo" twice. The drone stays on D. Watch how the gap between the tongue and the roof of the mouth narrows toward the front.
 
 ![As the mouth moves from oo to ee and back, the harmonics change over a steady D2.](docs/art/vowel-sweep.gif)
 
